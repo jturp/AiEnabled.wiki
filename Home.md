@@ -1,6 +1,4 @@
-Welcome to the AiEnabled wiki!
-
-## **MES Spawn Profiles**
+# **MES Spawn Profiles**
 ### **Bot Character Subtypes**
 
 #### **Enemy Bots**
@@ -15,6 +13,8 @@ Welcome to the AiEnabled wiki!
 * Target_Dummy
 * RoboDog
 
+---
+
 ### Bot Roles
 
 #### **Enemy Roles**
@@ -28,6 +28,8 @@ Welcome to the AiEnabled wiki!
 * Combat
 * Repair
 * Scavenger
+
+---
 
 ### **Allowed weapon and tool Subtypes by role**
 
