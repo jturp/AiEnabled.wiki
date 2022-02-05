@@ -1,6 +1,6 @@
 # **MES Spawn Profiles**
 ### **Bot Character Subtypes**
-
+**Tag:** `[BotType:Value]`
 #### **Enemy Bots**
 * Space_Skeleton
 * Space_Zombie
@@ -16,7 +16,7 @@
 ---
 
 ### Bot Roles
-
+**Tag:** `[BotBehavior:Value]`
 #### **Enemy Roles**
 * Grinder
 * Zombie
@@ -32,7 +32,7 @@
 ---
 
 ### **Allowed weapon and tool Subtypes by role**
-
+**Tag:** `[ToolSubtypeId:Value]`
 #### **RepairBot**
 * WelderItem
 * Welder2Item
