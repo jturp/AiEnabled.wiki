@@ -23,11 +23,15 @@
 * Ghost
 * Soldier
 * Bruiser
+* Creature
 
 #### **Friendly Roles**
 * Combat
 * Repair
 * Scavenger
+
+#### **Neutral Roles**
+* Nomad
 
 ---
 
