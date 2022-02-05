@@ -60,5 +60,5 @@
 * AngleGrinder3Item
 * AngleGrinder4Item
 
-#### **ZombieBot / GhostBot / BruiserBot / ScavengerBot**
+#### **ZombieBot / GhostBot / BruiserBot / CreatureBot / ScavengerBot**
 * None
