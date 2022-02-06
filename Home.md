@@ -18,6 +18,7 @@ Note: All commands are prefaced with `botai`
 ---
 
 # **MES Spawn Profiles**
+Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encounters-Systems/wiki/Bot-Spawn) for assistance with creating Bot Spawn Profiles.
 ### **Bot Character Subtypes**
 **Tag:** `[BotType:Value]`
 #### **Enemy Bots**
