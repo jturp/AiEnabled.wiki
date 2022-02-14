@@ -27,6 +27,8 @@ Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encount
 * Police_Bot
 * Ghost_Bot
 * Boss_Bot
+* Frosty_Zombie
+* Any other Character SubtypeId
 
 #### **Friendly Bots**
 * Drone_Bot
