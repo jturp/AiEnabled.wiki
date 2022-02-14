@@ -34,6 +34,8 @@ Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encount
 * Drone_Bot
 * Target_Dummy
 * RoboDog
+* Default_Astronaut
+* Default_Astronaut_Female
 
 ---
 
