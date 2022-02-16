@@ -71,7 +71,7 @@ Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encount
 * AutomaticRifleItem
 * PreciseAutomaticRifleItem
 * RapidFireAutomaticRifleItem
-* UlitimateAutomaticRifleItem
+* UltimateAutomaticRifleItem
 * SemiAutoPistolItem
 * FullAutoPistolItem
 * ElitePistolItem
