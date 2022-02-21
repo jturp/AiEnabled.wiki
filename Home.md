@@ -66,6 +66,7 @@ Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encount
 * Welder2Item
 * Welder3Item
 * Welder4Item
+* NOTE: Modded tools _may_ work as well, but must have type "MyObjectBuilder_Welder"
 
 #### **CombatBot / SoldierBot**
 * AutomaticRifleItem
@@ -77,12 +78,14 @@ Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encount
 * ElitePistolItem
 * BasicHandHeldLauncherItem
 * AdvancedHandHeldLauncherItem
+* NOTE: Modded tools _may_ work as well, but must have MyWeaponType of "Pistol", "Rifle", or "Rocket"
 
 #### **GrinderBot**
 * AngleGrinderItem
 * AngleGrinder2Item
 * AngleGrinder3Item
 * AngleGrinder4Item
+* NOTE: Modded tools _may_ work as well, but must have type "MyObjectBuilder_AngleGrinder"
 
 #### **ZombieBot / GhostBot / BruiserBot / CreatureBot / ScavengerBot**
 * None
