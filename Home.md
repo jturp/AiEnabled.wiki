@@ -3,17 +3,10 @@ Note: All commands are prefaced with `botai`
 ### **For Everyone**
 * `Fix` - use whenever your bots get stuck to spawn them in front of your current location
 
-### **Admin Only**
-* `MaxBots <value:int>` - sets the max number of bots that can be in the world at any given time. No restrictions.
-* `Music <value:boolean>` - if value is given, sets AllowBotMusic to value, otherwise toggles on or off. Accepts True or False.
-* `MaxHuntEnemy <value:int>` - sets the maximum distance that enemy bots are allowed to hunt. Range between 50 - 1000.
-* `MaxHuntFriendly <value:int>` - sets the maximum distance that friendly bots are allowed to hunt. Range between 50 - 1000.
-* `MaxBulletDistance <value:int>` - sets the maximum distance projectiles are allowed to travel. Range between 50 - 500.
-* `EnemyFlight <value:boolean>` - sets whether or not enemies are allowed to fly. Does not affect enemies already present. Accepts True or False.
-
-### **Debug**
+### **Debug (admin only)**
 * `Debug` - toggles Debug Draw on or off. If on, all bot paths and local map areas will be drawn. Only works server side.
-* `Spawn <role:string> <subtype:string>` - spawns a friendly CombatBot 50m in front of the player. Valid roles found below. Subtype is any character subtype
+* `Debug 2` - toggles additional map information to be drawn. Toggling this auto-toggles Debug Draw On, but not Off
+* `Spawn <role:string> <subtype:string> <name:string>` - spawns a bot 50m in front of the player. Valid roles found below. Subtype is any valid character subtype.
 
 ---
 
@@ -56,6 +49,7 @@ Check out the [MES Bot Spawn Wiki](https://github.com/MeridiusIX/Modular-Encount
 
 #### **Neutral Roles**
 * Nomad
+* Enforcer
 
 ---
 
