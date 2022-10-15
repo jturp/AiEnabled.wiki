@@ -6,7 +6,12 @@ Note: All commands are prefaced with `botai`
 ### **Debug (admin only)**
 * `Debug` - toggles Debug Draw on or off. If on, all bot paths and local map areas will be drawn. Only works server side.
 * `Debug 2` - toggles additional map information to be drawn. Toggling this auto-toggles Debug Draw On, but not Off
-* `Spawn <role:string> <subtype:string> <name:string>` - spawns a bot 50m in front of the player. Valid roles found below. Subtype is any valid character subtype.
+* `Spawn <role> <subtype> <name> <factionTag> <distanceFromPlayer>` - spawns a bot in front of the player. 
+** Role: String, valid roles found below.
+** Subtype: string, any valid character subtype.
+** Name: string, whatever you want to name the bot.
+** FactionTag: string, tag for faction you want to pair the bot with (will assign direct if the faction is NPC-only).
+** DistanceFromPlayer: int, distance in front of player to spawn the bot. Default is 25m.
 
 ---
 
