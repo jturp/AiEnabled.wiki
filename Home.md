@@ -8,7 +8,7 @@ Note: All commands are prefaced with `botai`
 * `Debug 2` - toggles additional map information to be drawn. Toggling this auto-toggles Debug Draw On, but not Off
 * `Spawn <role> <subtype> <name> <factionTag> <distanceFromPlayer>` - spawns a bot in front of the player.  
 
-    **Role**: String, valid roles found below. Default is CombatBot.
+    **Role**: string, valid roles found below. Default is CombatBot.
 
     **Subtype**: string, any valid character subtype. Default is Default_Astronaut.
 
